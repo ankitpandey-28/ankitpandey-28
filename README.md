@@ -168,27 +168,6 @@ I have hands-on experience with **React.js, Next.js, Python, FastAPI, TypeScript
 
 ---
 
-## 💼 Professional Experience
-
-### DET Intern — TIMKEN
-**September 2023 – June 2024** &nbsp;·&nbsp; Jamshedpur, India
-
-- Analyzed production and quality data to identify defects, optimize workflows, and support continuous process improvement
-- Collaborated with the Quality Control and Assembly teams, improving operational efficiency by **20%** while ensuring manufacturing quality standards
-- Performed quality inspections, defect analysis, and process validation
-
----
-
-## 📜 Certifications
-
-| Certification | Issuer |
-| --- | --- |
-| Internship Certificate — Quality Control and Assembly | TIMKEN |
-| Introduction to Cyber Security | Cisco |
-| FastAPI: The Complete Course | Udemy |
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
