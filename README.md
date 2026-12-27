@@ -37,9 +37,9 @@ letting a shopkeeper keep accounts by speaking.
       <p><a href="https://github.com/ankitpandey-28/JeevanQR">Code</a> &nbsp;·&nbsp; <a href="https://jeevan-qr-5tb1.vercel.app/"><b>Live demo →</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ankitpandey-28/munim-"><img src="./assets/projects/munim.jpg" width="100%" alt="Munim AI: voice-first ledger for kirana shops" /></a>
+      <a href="https://munim-ai-sepia.vercel.app"><img src="./assets/projects/munim.jpg" width="100%" alt="Munim AI: voice-first ledger for kirana shops" /></a>
       <p><b>A shop ledger you talk to.</b> Understands Hindi, Punjabi and Hinglish, works offline, and is backed by 621 automated tests.</p>
-      <p><a href="https://github.com/ankitpandey-28/munim-">Code</a></p>
+      <p><a href="https://github.com/ankitpandey-28/munim-">Code</a> &nbsp;·&nbsp; <a href="https://munim-ai-sepia.vercel.app"><b>Live demo →</b></a></p>
     </td>
   </tr>
   <tr>
