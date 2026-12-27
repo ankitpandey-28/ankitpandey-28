@@ -66,6 +66,13 @@ letting a shopkeeper keep accounts by speaking.
       <p><a href="https://github.com/ankitpandey-28/aerotrace-app">Code</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" align="center" valign="top">
+      <a href="https://github.com/ankitpandey-28/amazon-operations-analytics"><img src="./assets/projects/amazon-operations.jpg" width="50%" alt="Operations Analytics: finds why delivery KPIs change" /></a>
+      <p><b>Why did deliveries slip?</b> Checks 60,000 simulated e-commerce orders, writes weekly reviews and traces each KPI drop to its cause.</p>
+      <p><a href="https://github.com/ankitpandey-28/amazon-operations-analytics">Code</a></p>
+    </td>
+  </tr>
 </table>
 
 ## 🛠️ What I work with
