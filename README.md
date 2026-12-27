@@ -99,7 +99,7 @@ I have hands-on experience with **React.js, Next.js, Python, FastAPI, TypeScript
         <li>Incident reporting</li>
         <li>Bilingual support (English &amp; Hindi)</li>
       </ul>
-      <p><b>Tech:</b> Python · FastAPI · REST APIs · Uvicorn · JSON Storage · Vercel</p>
+      <p><b>Tech:</b> Python · FastAPI · REST APIs · PostgreSQL · Cloudinary · Vercel</p>
       <a href="https://github.com/ankitpandey-28/JeevanQR"><img src="https://img.shields.io/badge/Repository-0B1A33?style=for-the-badge&logo=github&logoColor=22D3EE" alt="JeevanQR repository" /></a>
       <a href="https://jeevan-qr-5tb1.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0B1A33?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="JeevanQR live demo" /></a>
     </td>
@@ -122,6 +122,25 @@ I have hands-on experience with **React.js, Next.js, Python, FastAPI, TypeScript
       </ul>
       <p><b>Tech:</b> Next.js · React.js · TypeScript · Python · FastAPI · WebRTC · WebSockets · SQLite</p>
       <a href="https://github.com/ankitpandey-28/scaler-zoom-workplace"><img src="https://img.shields.io/badge/Repository-0B1A33?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Video conferencing platform repository" /></a>
+      <a href="https://scaler-zoom-workplace.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-0B1A33?style=for-the-badge&logo=render&logoColor=22D3EE" alt="Video conferencing platform live demo" /></a>
+    </td>
+  </tr>
+</table>
+
+<table width="100%">
+  <tr>
+    <td>
+      <h3>🎙️ Munim AI — Voice-First Ledger for Kirana Shops</h3>
+      <p>An installable web app that lets shopkeepers record sales, credit and stock by speaking Hindi, Punjabi or Hinglish.</p>
+      <ul>
+        <li>Voice entries, saved only after confirmation</li>
+        <li>Customer ledger with payment reminders and UPI links</li>
+        <li>Stock predictions and supplier orders</li>
+        <li>Works offline and syncs later</li>
+        <li>621 automated tests</li>
+      </ul>
+      <p><b>Tech:</b> React · TypeScript · Vite · Supabase · Tailwind CSS · PWA</p>
+      <a href="https://github.com/ankitpandey-28/munim-"><img src="https://img.shields.io/badge/Repository-0B1A33?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Munim AI repository" /></a>
     </td>
   </tr>
 </table>
@@ -136,7 +155,6 @@ I have hands-on experience with **React.js, Next.js, Python, FastAPI, TypeScript
         <li>Role-based dashboards (client &amp; driver)</li>
         <li>Cargo booking</li>
         <li>Truck listing</li>
-        <li>Shipment tracking</li>
         <li>Multilingual support (English &amp; Hindi)</li>
         <li>REST API integration</li>
         <li>JWT authentication</li>
@@ -169,11 +187,6 @@ I have hands-on experience with **React.js, Next.js, Python, FastAPI, TypeScript
 ---
 
 ## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ankitpandey-28&show_icons=true&hide_rank=true&disable_animations=true&hide_border=true&bg_color=0A1630&title_color=22D3EE&icon_color=3B82F6&text_color=CBD5E1&ring_color=22D3EE" height="170" alt="Ankit Pandey's GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankitpandey-28&layout=compact&langs_count=6&disable_animations=true&hide_border=true&bg_color=0A1630&title_color=22D3EE&text_color=CBD5E1" height="170" alt="Ankit Pandey's most-used languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=ankitpandey-28&disable_animations=true&hide_border=true&background=0A1630&ring=3B82F6&fire=22D3EE&currStreakNum=E0F2FE&sideNums=E0F2FE&currStreakLabel=22D3EE&sideLabels=93C5FD&dates=64748B&stroke=1E3A8A" alt="Ankit Pandey's GitHub contribution streak" />
